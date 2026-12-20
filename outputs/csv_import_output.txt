@@ -1,0 +1,13 @@
+Successfully inserted: 6
+Skipped records: 0
+
+USER DATABASE RECORDS
+ID   Name                  Email                         
+------------------------------------------------------------
+1    Aarav Sharma          aarav@example.com             
+2    Priya Patel           priya@example.com             
+3    Rahul Verma           rahul@example.com             
+4    Sneha Gupta           sneha@example.com             
+5    Rohan Singh           rohan@example.com             
+6    Ananya Joshi          ananya@example.com            
+Total users: 6

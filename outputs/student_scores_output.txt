@@ -1,0 +1,10 @@
+STUDENT SCORE ANALYSIS
+========================================
+Aarav: 85.00
+Priya: 92.00
+Rahul: 75.00
+Sneha: 92.00
+Rohan: 80.00
+Ananya: 88.00
+Overall Average: 85.33
+Chart saved as student_scores.png

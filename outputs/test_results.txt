@@ -1,0 +1,9 @@
+test_books_fetch_and_upsert (test_assignment.AssignmentTests.test_books_fetch_and_upsert) ... ok
+test_csv_import_duplicate_and_invalid_records (test_assignment.AssignmentTests.test_csv_import_duplicate_and_invalid_records) ... ok
+test_student_api_and_chart (test_assignment.AssignmentTests.test_student_api_and_chart) ... 127.0.0.1 - - [21/Dec/2026 00:27:09] "GET /students HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.509s
+
+OK

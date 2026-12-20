@@ -1,0 +1,43 @@
+BOOKS RETRIEVED FROM DATABASE (live API run)
+============================================================
+Title: Counterterrorism and Cybersecurity
+Author: Newton Lee
+Publication Year: 2013
+------------------------------------------------------------
+Title: Cybersecurity
+Author: S. R. Westcott, Jean Riescher Westcott
+Publication Year: 1900
+------------------------------------------------------------
+Title: Cybersecurity
+Author: C. P. Gupta, K. K. Goyal
+Publication Year: 2020
+------------------------------------------------------------
+Title: Cybersecurity Essentials
+Author: Charles J. Brooks, Christopher Grow, Philip Craig, Donald Short
+Publication Year: 2018
+------------------------------------------------------------
+Title: Cybersecurity Ethics
+Author: Mary Manjikian
+Publication Year: 2017
+------------------------------------------------------------
+Title: Cybersecurity Law
+Author: Jeff Kosseff
+Publication Year: 2017
+------------------------------------------------------------
+Title: Cybersecurity for Beginners
+Author: Raef Meeuwisse
+Publication Year: 2015
+------------------------------------------------------------
+Title: Cybersecurity for Beginners
+Author: Attila KOVACS
+Publication Year: 2019
+------------------------------------------------------------
+Title: Cybersecurity for Dummies
+Author: Dummies, Steinberg, Joseph
+Publication Year: 2019
+------------------------------------------------------------
+Title: Cybersecurity for Dummies
+Author: JOSEPH STEINBERG
+Publication Year: 2020
+------------------------------------------------------------
+Total books: 10
